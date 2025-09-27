@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.sections {
+    margin-bottom: 2px;
+}
+
+.education {
+    width: 100%;
+}
+
+.cgpa {
+    text-align: right;
+}
+
+#mail {
+    margin-bottom: 0px;
+    margin-top: 5px;
+}
+
+.linkedin {
+    margin-top: 2px;
+}
+
+p,
+ul,
+table {
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+.project{
+    font-size: 14px;
+}
